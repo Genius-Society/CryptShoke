@@ -1,6 +1,7 @@
 # CryptShoke
 [![license](https://img.shields.io/github/license/MuGemSt/CryptShoke.svg)](https://github.com/MuGemSt/CryptShoke/blob/master/LICENSE)
 [![GitHub release](https://img.shields.io/github/release/MuGemSt/CryptShoke.svg)](https://github.com/MuGemSt/CryptShoke/releases/latest)
+[![itch](https://img.shields.io/badge/itch.io-CryptShoke-fa5c5c.svg)](https://genius-society.itch.io/cryptshoke)
 
 A 3D TPS game developed on Unity3D
 
