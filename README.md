@@ -11,8 +11,9 @@ git clone git@github.com:Genius-Society/CryptShoke.git
 cd CryptShoke
 ```
 
-## Requirement
-Running game body may require [DirectX](https://download.microsoft.com/download/1/7/1/1718CCC4-6315-4D8E-9543-8E28A4E18C4C/dxwebsetup.exe)
+## Requirements
+- Compatible with Windows 7+
+- Running game body may require [DirectX](https://download.microsoft.com/download/1/7/1/1718CCC4-6315-4D8E-9543-8E28A4E18C4C/dxwebsetup.exe)
 
 ## Scenario
 Our protagonist crosses into a crypt. Trolls and robots, ancient and future, are all mixed in this world. Faced with all sorts of enemies, how could he escape the maze with his gun? Let's see what he will get!
