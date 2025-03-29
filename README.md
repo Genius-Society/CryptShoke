@@ -1,9 +1,15 @@
 # CryptShoke
 [![license](https://img.shields.io/github/license/Genius-Society/CryptShoke.svg)](https://github.com/Genius-Society/CryptShoke/blob/master/LICENSE)
-[![itch](https://img.shields.io/badge/itch.io-CryptShoke-fa5c5c.svg)](https://genius-society.itch.io/cryptshoke)
-[![bilibili](https://img.shields.io/badge/bilibili-BV1UqrgYXE2E-fc8bab.svg)](https://www.bilibili.com/video/BV1UqrgYXE2E)
+[![itch](https://img.shields.io/badge/release-itch.io-fa5c5c.svg)](https://genius-society.itch.io/cryptshoke)
+[![bili](https://img.shields.io/badge/bilibili-BV1UqrgYXE2E-fc8bab.svg)](https://www.bilibili.com/video/BV1UqrgYXE2E)
 
 A 3D TPS game developed on Unity3D
+
+## Code download
+```bash
+git clone git@github.com:Genius-Society/CryptShoke.git
+cd CryptShoke
+```
 
 ## Requirement
 Running game body may require [DirectX](https://download.microsoft.com/download/1/7/1/1718CCC4-6315-4D8E-9543-8E28A4E18C4C/dxwebsetup.exe)
@@ -12,7 +18,7 @@ Running game body may require [DirectX](https://download.microsoft.com/download/
 Our protagonist crosses into a crypt. Trolls and robots, ancient and future, are all mixed in this world. Faced with all sorts of enemies, how could he escape the maze with his gun? Let's see what he will get!
 
 ## Basic introduction to the game
-Operate the protagonist to walk in a crypt, and hit the boss in the boss room to win. The game is divided into three difficulty modes: simple, medium, and difficult for players to choose.
+Operate the protagonist to walk in a crypt, and hit the boss in the boss room to win. The game is divided into three difficulty modes: simple, medium, and difficult for players to choose. The intro in Chinese is [here](./readme-cn.pdf).
 
 <div align=center>
     <b>Figure 1: Game main interface</b><br>
@@ -45,13 +51,13 @@ Operate the protagonist to walk in a crypt, and hit the boss in the boss room to
 </div>
 
 ## Future work
-1. The pause button can be set
-2. Set up more levels and switch between levels
-3. More skills and more items
-4. Program optimization
+- The pause button can be set
+- Set up more levels and switch between levels
+- More skills and more items
+- Program optimization
 
-## Reference
-[1] Unity3D official website: <https://unity.com><br>
-[2] MANEW: <http://www.manew.com><br>
-[3] Unity Manual: <https://docs.unity3d.com/Manual/index.html><br>
-[4] CSDN: <https://www.csdn.net>
+## Thanks
+- [Unity3D](https://unity.com) official website
+- Game MANEW
+- Unity [Manual](https://docs.unity3d.com/Manual/index.html)
+- [CSDN](https://www.csdn.net)
