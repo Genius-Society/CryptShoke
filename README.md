@@ -1,5 +1,5 @@
 # CryptShoke
-[![license](https://img.shields.io/github/license/Genius-Society/CryptShoke.svg)](https://github.com/Genius-Society/CryptShoke/blob/master/LICENSE)
+[![license](https://img.shields.io/github/license/Genius-Society/CryptShoke.svg)](https://github.com/Genius-Society/CryptShoke/blob/main/LICENSE)
 [![itch](https://img.shields.io/badge/release-itch.io-fa5c5c.svg)](https://genius-society.itch.io/cryptshoke)
 [![bili](https://img.shields.io/badge/bilibili-BV1UqrgYXE2E-fc8bab.svg)](https://www.bilibili.com/video/BV1UqrgYXE2E)
 
