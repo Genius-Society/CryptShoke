@@ -58,7 +58,7 @@ Operate the protagonist to walk in a crypt, and hit the boss in the boss room to
 - Program optimization
 
 ## Thanks
-- [Unity3D](https://unity.com) official website
-- Game MANEW
-- Unity [Manual](https://docs.unity3d.com/Manual/index.html)
+- [Unity official website](https://unity.com)
+- Game MANEW (游戏蛮牛)
+- [Unity user manual](https://docs.unity3d.com/Manual/index.html)
 - [CSDN](https://www.csdn.net)
